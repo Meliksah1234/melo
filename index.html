@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tekstil Dönüşümü ve Sürdürülebilirlik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #F5F7FA;
+            color: #4A4A4A;
+        }
+
+        header {
+            background-color: #2D3E50;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 6rem 1rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            font-size: 3.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.4rem;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .intro h2 {
+            color: #1A2B3C;
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .intro h2::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background-color: #FFD700;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h3 {
+            color: #FFD700;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #2D3E50;
+            color: #F5F7FA;
+            text-align: center;
+            padding: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        /* Sürdürülebilirlik Bölümü Stilleri */
+        .sustainability-section {
+            padding: 4rem 5%;
+            background-color: #eaf4e7;
+            color: #3d5a44;
+        }
+
+        .sustainability-section h2 {
+            color: #2b4f33;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .sustainability-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .sustainability-content .card {
+            background-color: #FFFFFF;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .sustainability-content .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .sustainability-content .card i {
+            font-size: 3rem;
+            color: #4a8d56;
+            margin-bottom: 1rem;
+        }
+
+        .sustainability-content .card h3 {
+            color: #2b4f33;
+            margin-top: 0;
+        }
+
+        .sustainability-content .card p {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tekstil Dönüşümü</h1>
+        <p>Estetik ve fonksiyonelliği bir araya getiren sürdürülebilir yaklaşımlar.</p>
+    </header>
+
+    <section class="intro">
+        <h2>Hizmetlerimiz</h2>
+        <div class="content">
+            <div class="card">
+                <h3>Yenilikçi Tasarım</h3>
+                <p>Kumaşların potansiyelini en üst düzeye çıkaran modern ve özgün tasarımlar sunuyoruz.</p>
+            </div>
+            <div class="card">
+                <h3>Kalite Kontrol</h3>
+                <p>Her aşamada titizlikle çalışarak yüksek standartlarda ürünler elde ediyoruz.</p>
+            </div>
+            <div class="card">
+                <h3>Sürdürülebilir Çözümler</h3>
+                <p>Çevreye duyarlı yaklaşımlarla atık miktarını en aza indiriyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sustainability-section">
+        <h2>Sürdürülebilir Tekstil: Geleceği Dokumak</h2>
+        <div class="sustainability-content">
+            <div class="card">
+                <i class="fas fa-recycle"></i>
+                <h3>Döngüsel Ekonomi</h3>
+                <p>Tekstil ürünlerinin yaşam döngüsünü uzatarak atıkları en aza indirir. Geri dönüştürülmüş materyaller kullanarak yeni ürünler yaratırız.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-leaf"></i>
+                <h3>Çevre Dostu Üretim</h3>
+                <p>Organik pamuk, kenevir ve bambu gibi doğal kaynakları kullanarak su ve enerji tüketimini azaltır, kimyasal kullanımını sınırlarız.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-seedling"></i>
+                <h3>Yenilikçi Malzemeler</h3>
+                <p>Mantar derisi, ananas lifi ve yenilenebilir kaynaklardan elde edilen kumaşlar gibi geleceğin malzemelerini araştırıyor ve kullanıyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Tekstil Dönüşümü. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
